@@ -1,6 +1,4 @@
 #  CS 5304 HW1 - Tier 3 Report
-By Chris M. Wang (mw866@cornell.edu)
-
 ## Requirement 1: A maximum 1-page discussion of the value of this assignment.
 
 ### Why would we assign it? 
@@ -13,10 +11,10 @@ It has helped me to better understand the following important concepts:
 ### How does this exercise compare with selecting data science tools for a first project at a recently formed Startup company?
 Personally, I feel this is better suited for most beginners the the tool selection project. Only after one is familiarized with one tool can he/she assess other tools.
 
-## Requirement 2### 2. A maximum 1-page discussion with suggestions for how we could improve the assignment.
+## Requirement 2### 2. A maximum 1-page discussion with suggestions for how we could improve the assignment.
 Since this is a starter project, it helps to structure the questions in a concise and linear manner.
 
-## Requirement 3### 3. A maximum 2-page discussion describing how you will build a data science pipeline for analyzing large and small data sets for this course.
+## Requirement 3### 3. A maximum 2-page discussion describing how you will build a data science pipeline for analyzing large and small data sets for this course.
 
 I plan to following the following model almost linearly:
 

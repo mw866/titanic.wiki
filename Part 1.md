@@ -1,6 +1,4 @@
 #  CS 5304 HW1 - Tier 1 Report
-By Chris M. Wang (mw866@cornell.edu)
-
 ## Requirement 1
 ### work with the Titanic Data Set from Kaggle at https://www.kaggle.com/c/titanic
 Please refer to the code submission

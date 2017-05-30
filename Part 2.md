@@ -1,6 +1,4 @@
 #  CS 5304 HW1 - Tier 2 Report
-By Chris M. Wang (mw866@cornell.edu)
-
 ## Requirement 1
 ### A maximum 2-page addendum to the report will provide visual evidence that the student used Spark running on Amazon Web Services (AWS) to complete the project
 Please refer to the __Addendum 1__ at the end of the report.
@@ -38,4 +36,4 @@ In short...
 ![](images/create_cluster.png)
 ![](images/cluster_status.png)
 ![](images/ganglia.png)
-			
+​			
